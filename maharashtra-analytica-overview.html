@@ -1,0 +1,2279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Maharashtra Analytica (TMA) — Official Company Overview</title>
+  <meta
+    name="description"
+    content="The Maharashtra Analytica (TMA) — Research-driven political consulting, strategic intelligence, ground surveys, and campaign management across all 36 districts of Maharashtra."
+  />
+  <link rel="icon" type="image/png" href="assets/tma-logo-white.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --gold: #f5c800;
+      --gold-hover: #e3b800;
+      --gold-deep: #9c7200;
+      --gold-warm: #c98a00;
+      --gold-soft: rgba(245, 200, 0, 0.12);
+      --gold-border: rgba(245, 200, 0, 0.35);
+
+      --obsidian: #080808;
+      --charcoal: #111111;
+      --surface-dark: #161614;
+      --cream: #faf7f2;
+      --cream-deep: #f2ede3;
+      --white: #ffffff;
+
+      --ink: #111111;
+      --ink-body: #363636;
+      --ink-muted: #66635d;
+      --line: rgba(17, 17, 17, 0.1);
+      --line-strong: rgba(17, 17, 17, 0.18);
+      --line-dark: rgba(255, 255, 255, 0.11);
+
+      --green: #166534;
+      --green-bg: #dcfce7;
+      --amber: #92400e;
+      --amber-bg: #fef3c7;
+
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-card: 0 10px 32px rgba(0, 0, 0, 0.06);
+      --shadow-elevated: 0 22px 54px rgba(0, 0, 0, 0.32);
+
+      --font-serif: "Playfair Display", "Noto Sans Devanagari", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --container: 1180px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 76px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--cream);
+      color: var(--ink-body);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img, svg { display: block; }
+    a { color: inherit; text-decoration: none; }
+
+    ::selection {
+      background: var(--gold);
+      color: var(--charcoal);
+    }
+
+    .container {
+      width: min(100% - 2.5rem, var(--container));
+      margin-inline: auto;
+    }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    /* Section Header */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 24px;
+      height: 2px;
+      background-color: var(--gold);
+    }
+
+    .eyebrow-dark {
+      color: var(--gold);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 2.1rem;
+    }
+
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.9rem, 3.3vw, 2.65rem);
+      font-weight: 600;
+      line-height: 1.12;
+      margin-top: 0.55rem;
+    }
+
+    .section-head h2 .gold {
+      color: var(--gold-warm);
+    }
+
+    .section-head-dark h2 {
+      color: var(--white);
+    }
+
+    .section-head-dark h2 .gold {
+      color: var(--gold);
+    }
+
+    .section-head p {
+      margin: 0.7rem 0 0;
+      font-size: 0.96rem;
+      color: var(--ink-muted);
+    }
+
+    .section-head-dark p {
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    .section-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .section-row .section-head {
+      margin-bottom: 0;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 700;
+      padding: 0.76rem 1.45rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .btn-gold {
+      background-color: var(--gold);
+      color: var(--charcoal);
+      box-shadow: 0 8px 24px rgba(245, 200, 0, 0.25);
+    }
+
+    .btn-gold:hover {
+      background-color: var(--gold-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(245, 200, 0, 0.34);
+    }
+
+    .btn-dark {
+      background-color: var(--charcoal);
+      color: var(--white);
+    }
+
+    .btn-dark:hover {
+      background-color: #242424;
+      transform: translateY(-1px);
+    }
+
+    .btn-outline-light {
+      background-color: rgba(255, 255, 255, 0.05);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.26);
+    }
+
+    .btn-outline-light:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+      background-color: rgba(245, 200, 0, 0.08);
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background-color: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+      transition: box-shadow 0.25s ease;
+    }
+
+    .site-header.scrolled {
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.68rem;
+      min-width: 0;
+    }
+
+    .brand-logo {
+      height: 48px;
+      width: 48px;
+      object-fit: contain;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--charcoal);
+      white-space: nowrap;
+    }
+
+    .brand-sub {
+      font-size: 0.64rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+    }
+
+    .nav-links a {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      position: relative;
+      padding: 0.25rem 0;
+      transition: color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--charcoal);
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      background-color: var(--gold);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.2s ease;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-shrink: 0;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background-color: var(--cream-deep);
+      border: 1px solid var(--line-strong);
+      border-radius: 999px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.26rem 0.62rem;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .lang-btn.active {
+      background-color: var(--charcoal);
+      color: var(--gold);
+    }
+
+    .nav-cta {
+      padding: 0.52rem 1.05rem;
+      font-size: 0.79rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      border: 1px solid var(--line-strong);
+      background: var(--white);
+      color: var(--charcoal);
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background-color: var(--obsidian);
+      color: var(--white);
+      padding: clamp(3rem, 5.5vw, 4.5rem) 0 clamp(2.4rem, 4.5vw, 3.2rem);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background: url("assets/tma_new_hero_bg_clean.jpg") center / cover no-repeat;
+      opacity: 0.68;
+      transform: scale(1.02);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(circle at 78% 36%, rgba(245, 200, 0, 0.14), transparent 44%),
+        linear-gradient(100deg, rgba(8, 8, 8, 0.94) 0%, rgba(8, 8, 8, 0.78) 54%, rgba(8, 8, 8, 0.88) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.82fr);
+      gap: clamp(2rem, 4.5vw, 3.8rem);
+      align-items: center;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.36rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid var(--gold-border);
+      background: rgba(245, 200, 0, 0.08);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    .hero-pill::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(245, 200, 0, 0.2);
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.45rem, 4.8vw, 4.1rem);
+      font-weight: 600;
+      line-height: 1.03;
+      color: var(--white);
+      margin-top: 1rem;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero-slogan {
+      margin: 0.9rem 0 0;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.08rem, 1.7vw, 1.3rem);
+      color: #f4df83;
+      line-height: 1.4;
+    }
+
+    .hero-lead {
+      margin: 1rem 0 0;
+      max-width: 56ch;
+      font-size: 0.98rem;
+      color: rgba(255, 255, 255, 0.78);
+      line-height: 1.68;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-top: 1.75rem;
+    }
+
+    /* Crest Medallion Card */
+    .crest-card {
+      position: relative;
+      background: linear-gradient(160deg, #ffffff 0%, #faf6ee 100%);
+      border-radius: var(--radius-lg);
+      padding: 2rem 1.75rem 1.5rem;
+      text-align: center;
+      box-shadow: var(--shadow-elevated);
+      border: 1px solid rgba(245, 200, 0, 0.45);
+      max-width: 360px;
+      margin-inline: auto;
+      width: 100%;
+    }
+
+    .crest-card::before,
+    .crest-card::after {
+      content: "";
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      border-color: var(--gold);
+      border-style: solid;
+      pointer-events: none;
+    }
+
+    .crest-card::before {
+      top: 12px;
+      left: 12px;
+      border-width: 2px 0 0 2px;
+      border-radius: 6px 0 0 0;
+    }
+
+    .crest-card::after {
+      bottom: 12px;
+      right: 12px;
+      border-width: 0 2px 2px 0;
+      border-radius: 0 0 6px 0;
+    }
+
+    .crest-logo {
+      width: min(210px, 72%);
+      height: auto;
+      margin: 0 auto;
+    }
+
+    .crest-divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 1rem 0 0.85rem;
+    }
+
+    .crest-motto {
+      margin: 0;
+      font-size: 0.69rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      line-height: 1.55;
+    }
+
+    /* Hero bottom KPI strip */
+    .hero-stats {
+      margin-top: 2.5rem;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius-md);
+      background: rgba(14, 14, 13, 0.72);
+      backdrop-filter: blur(12px);
+      overflow: hidden;
+    }
+
+    .hero-stat {
+      padding: 1.15rem 1.25rem;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .hero-stat:last-child {
+      border-right: none;
+    }
+
+    .hero-stat-num {
+      font-family: var(--font-serif);
+      font-size: clamp(1.75rem, 2.8vw, 2.3rem);
+      font-weight: 600;
+      line-height: 1;
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+
+    .hero-stat-text strong {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--white);
+      line-height: 1.2;
+    }
+
+    .hero-stat-text span {
+      display: block;
+      font-size: 0.74rem;
+      color: rgba(255, 255, 255, 0.6);
+      margin-top: 2px;
+    }
+
+    /* Ticker Ribbon */
+    .ticker {
+      background-color: var(--gold);
+      color: var(--charcoal);
+      overflow: hidden;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+      padding: 0.68rem 0;
+    }
+
+    .ticker-track {
+      display: flex;
+      width: max-content;
+      animation: ticker 30s linear infinite;
+    }
+
+    .ticker:hover .ticker-track {
+      animation-play-state: paused;
+    }
+
+    .ticker-group {
+      display: flex;
+      align-items: center;
+      gap: 1.8rem;
+      padding-right: 1.8rem;
+      font-size: 0.73rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .ticker-star {
+      font-size: 0.78rem;
+      opacity: 0.65;
+    }
+
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    /* Sections */
+    .section {
+      padding: clamp(3rem, 5vw, 4.4rem) 0;
+    }
+
+    .section-white {
+      background-color: var(--white);
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-dark {
+      background-color: #0d0d0d;
+      color: rgba(255, 255, 255, 0.82);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .section-dark::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: 0.055;
+      background-image:
+        linear-gradient(rgba(255, 255, 255, 0.6) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.6) 1px, transparent 1px);
+      background-size: 52px 52px;
+      pointer-events: none;
+    }
+
+    .section-dark > .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Bento About + Vision & Mission */
+    .about-bento {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 1.25rem;
+      align-items: stretch;
+    }
+
+    .about-card {
+      background-color: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.6rem, 3vw, 2.2rem);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: var(--shadow-card);
+    }
+
+    .about-card p {
+      margin: 0 0 1rem;
+      font-size: 0.96rem;
+      line-height: 1.72;
+      color: var(--ink-body);
+    }
+
+    .about-card p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .values-bar {
+      margin-top: 1.5rem;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .values-label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      margin-bottom: 0.65rem;
+    }
+
+    .values-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+
+    .value-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      background-color: var(--cream);
+      border: 1px solid var(--line-strong);
+      padding: 0.32rem 0.72rem;
+      border-radius: 999px;
+    }
+
+    .mv-stack {
+      display: grid;
+      gap: 1.15rem;
+    }
+
+    .vm-card {
+      border-radius: var(--radius-lg);
+      padding: 1.55rem 1.65rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .vm-vision {
+      background: linear-gradient(145deg, #111111 0%, #1c1b17 100%);
+      color: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(245, 200, 0, 0.28);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
+    }
+
+    .vm-mission {
+      background: linear-gradient(145deg, #111111 0%, #1c1b17 100%);
+      color: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(245, 200, 0, 0.28);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.18);
+    }
+
+    .vm-kicker {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.45rem;
+      display: block;
+    }
+
+    .vm-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 0.55rem;
+    }
+
+    .vm-card p {
+      margin: 0;
+      font-size: 0.91rem;
+      color: rgba(255, 255, 255, 0.76);
+      line-height: 1.65;
+    }
+
+    /* Founder & Team (Dark Band) */
+    .people-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 1.4rem;
+      align-items: stretch;
+    }
+
+    .founder-card {
+      position: relative;
+      background: linear-gradient(155deg, #171715 0%, #10100f 100%);
+      border: 1px solid rgba(245, 200, 0, 0.28);
+      border-radius: var(--radius-lg);
+      padding: 1.9rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .founder-top {
+      display: flex;
+      align-items: center;
+      gap: 1.15rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .founder-seal {
+      width: 72px;
+      height: 72px;
+      flex-shrink: 0;
+      border-radius: 18px;
+      background: radial-gradient(circle at 30% 25%, rgba(245, 200, 0, 0.25), rgba(245, 200, 0, 0.06));
+      border: 1px solid rgba(245, 200, 0, 0.45);
+      display: grid;
+      place-items: center;
+      color: var(--gold);
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      font-weight: 700;
+    }
+
+    .founder-role {
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.2rem;
+    }
+
+    .founder-card h3 {
+      font-family: var(--font-serif);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1.15;
+    }
+
+    .founder-card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: rgba(255, 255, 255, 0.76);
+      line-height: 1.68;
+    }
+
+    .founder-quote {
+      margin-top: 1.3rem;
+      padding: 0.95rem 1.1rem;
+      border-left: 2px solid var(--gold);
+      background: rgba(245, 200, 0, 0.06);
+      border-radius: 0 10px 10px 0;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 0.98rem;
+      color: #f6e6a2;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.95rem;
+    }
+
+    .team-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--line-dark);
+      border-radius: var(--radius-md);
+      padding: 1.3rem 1.3rem;
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .team-card:hover {
+      border-color: rgba(245, 200, 0, 0.45);
+      background: rgba(245, 200, 0, 0.05);
+      transform: translateY(-2px);
+    }
+
+    .team-idx {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.45rem;
+    }
+
+    .team-card h4 {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-bottom: 0.4rem;
+    }
+
+    .team-card p {
+      margin: 0;
+      font-size: 0.83rem;
+      color: rgba(255, 255, 255, 0.66);
+      line-height: 1.52;
+    }
+
+    /* Services — Sleek 3x3 Architectural Grid over Official Illustrated Backdrop */
+    .services-section {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background-color: #fbf7ef;
+      border-top: 1px solid rgba(201, 138, 0, 0.22);
+      border-bottom: 1px solid rgba(201, 138, 0, 0.22);
+    }
+
+    .services-section::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background: url("assets/services-bg.png") center / cover no-repeat;
+      opacity: 0.96;
+    }
+
+    .services-section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(ellipse 68% 58% at 50% 54%, rgba(255, 253, 248, 0.56) 0%, rgba(255, 251, 242, 0.14) 100%),
+        linear-gradient(180deg, rgba(255, 252, 245, 0.42) 0%, rgba(255, 252, 245, 0.08) 42%, rgba(255, 252, 245, 0.28) 100%);
+      pointer-events: none;
+    }
+
+    .services-section .section-head {
+      max-width: 720px;
+      margin-inline: auto;
+      text-align: center;
+      margin-bottom: 2.25rem;
+    }
+
+    .services-section .eyebrow {
+      justify-content: center;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      border: 1px solid rgba(201, 138, 0, 0.28);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 22px 54px rgba(17, 17, 17, 0.09);
+    }
+
+    .service-cell {
+      position: relative;
+      padding: 1.5rem 1.45rem;
+      border-right: 1px solid rgba(17, 17, 17, 0.08);
+      border-bottom: 1px solid rgba(17, 17, 17, 0.08);
+      background-color: transparent;
+      transition: background-color 0.22s ease, transform 0.22s ease;
+    }
+
+    .service-cell:nth-child(3n) {
+      border-right: none;
+    }
+
+    .service-cell:nth-last-child(-n+3) {
+      border-bottom: none;
+    }
+
+    .service-cell:hover {
+      background-color: rgba(255, 250, 224, 0.82);
+    }
+
+    .service-cell::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 3px;
+      background-color: var(--gold);
+      transition: width 0.28s ease;
+    }
+
+    .service-cell:hover::after {
+      width: 100%;
+    }
+
+    .service-cell h3 {
+      font-family: var(--font-serif);
+      font-size: 1.07rem;
+      font-weight: 600;
+      line-height: 1.28;
+      margin-bottom: 0.5rem;
+      color: var(--ink);
+    }
+
+    .service-cell p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+      line-height: 1.55;
+    }
+
+    /* Projects & Visual Case Studies */
+    .filter-tabs {
+      display: inline-flex;
+      gap: 0.3rem;
+      padding: 4px;
+      border-radius: 999px;
+      background-color: var(--white);
+      border: 1px solid var(--line-strong);
+    }
+
+    .filter-btn {
+      font-family: var(--font-sans);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 0.4rem 0.92rem;
+      border-radius: 999px;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .filter-btn.active {
+      background-color: var(--charcoal);
+      color: var(--gold);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+    }
+
+    .project-card {
+      background-color: var(--white);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+    }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-media {
+      position: relative;
+      height: 175px;
+      overflow: hidden;
+      background-color: var(--charcoal);
+    }
+
+    .project-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.55s ease;
+    }
+
+    .project-card:hover .project-media img {
+      transform: scale(1.06);
+    }
+
+    .project-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(8, 8, 8, 0.78) 0%, rgba(8, 8, 8, 0.12) 60%, transparent 100%);
+    }
+
+    .project-status {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 2;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.68rem;
+      border-radius: 999px;
+    }
+
+    .status-completed {
+      background-color: var(--green-bg);
+      color: var(--green);
+    }
+
+    .status-ongoing {
+      background-color: var(--amber-bg);
+      color: var(--amber);
+    }
+
+    .project-bigstat {
+      position: absolute;
+      bottom: 10px;
+      left: 14px;
+      z-index: 2;
+      display: flex;
+      align-items: baseline;
+      gap: 0.45rem;
+      color: var(--white);
+    }
+
+    .project-bigstat strong {
+      font-family: var(--font-serif);
+      font-size: 1.7rem;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .project-bigstat span {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .project-body {
+      padding: 1.25rem 1.3rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .project-body h3 {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 600;
+      line-height: 1.28;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-body p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+      line-height: 1.56;
+    }
+
+    .project-result {
+      margin-top: auto;
+      padding-top: 0.85rem;
+      margin-top: 0.9rem;
+      border-top: 1px dashed var(--line-strong);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--charcoal);
+    }
+
+    /* Clients Panel */
+    .clients-panel {
+      margin-top: 1.65rem;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, #0d0d0d 0%, #1c1a13 100%);
+      border: 1px solid rgba(245, 200, 0, 0.3);
+      padding: 1.75rem 1.9rem;
+      color: var(--white);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
+    }
+
+    .clients-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 0.75rem 2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .clients-head h3 {
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--white);
+      margin-top: 0.35rem;
+    }
+
+    .clients-note {
+      margin: 0;
+      max-width: 400px;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.65);
+      line-height: 1.5;
+    }
+
+    .client-metrics {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0.85rem;
+    }
+
+    .client-tile {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 0.95rem 0.9rem;
+      text-align: center;
+      transition: border-color 0.2s ease;
+    }
+
+    .client-tile:hover {
+      border-color: var(--gold);
+    }
+
+    .client-tile strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.85rem;
+      font-weight: 600;
+      color: var(--gold);
+      line-height: 1;
+    }
+
+    .client-tile span {
+      display: block;
+      margin-top: 0.35rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.86);
+      line-height: 1.28;
+    }
+
+    /* Contact + Social + Website */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: clamp(1.5rem, 3.5vw, 2.8rem);
+      align-items: start;
+    }
+
+    .contact-left h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.8rem, 2.8vw, 2.3rem);
+      font-weight: 600;
+      line-height: 1.15;
+      margin-top: 0.5rem;
+    }
+
+    .contact-left p {
+      margin: 0.7rem 0 1.25rem;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .social-block {
+      margin-top: 1.6rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--line);
+    }
+
+    .social-title {
+      display: block;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      margin-bottom: 0.75rem;
+    }
+
+    .social-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.52rem 0.9rem;
+      border-radius: 10px;
+      background-color: var(--cream);
+      border: 1px solid var(--line-strong);
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--charcoal);
+      transition: all 0.18s ease;
+    }
+
+    .social-btn:hover {
+      background-color: var(--gold);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+
+    .contact-cards {
+      display: grid;
+      gap: 0.8rem;
+    }
+
+    .c-card {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.85rem;
+      padding: 0.98rem 1.15rem;
+      border-radius: var(--radius-md);
+      background-color: var(--cream);
+      border: 1px solid var(--line);
+      transition: border-color 0.2s ease;
+    }
+
+    .c-card:hover {
+      border-color: var(--gold);
+    }
+
+    .c-main {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.8rem;
+      min-width: 0;
+    }
+
+    .c-icon {
+      width: 38px;
+      height: 38px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      background-color: var(--charcoal);
+      color: var(--gold);
+      display: grid;
+      place-items: center;
+    }
+
+    .c-label {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      margin-bottom: 0.15rem;
+    }
+
+    .c-val {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      word-break: break-word;
+      line-height: 1.45;
+    }
+
+    .c-val a:hover {
+      color: var(--gold-deep);
+      text-decoration: underline;
+    }
+
+    .copy-btn {
+      flex-shrink: 0;
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 0.34rem 0.68rem;
+      border-radius: 7px;
+      background-color: var(--white);
+      border: 1px solid var(--line-strong);
+      color: var(--charcoal);
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+
+    .copy-btn:hover {
+      border-color: var(--charcoal);
+    }
+
+    .copy-btn.copied {
+      background-color: var(--green-bg);
+      border-color: #86efac;
+      color: var(--green);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--obsidian);
+      color: rgba(255, 255, 255, 0.65);
+      padding: 1.4rem 0;
+      font-size: 0.8rem;
+      border-top: 2px solid var(--gold);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.65rem 1.5rem;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.15rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold);
+    }
+
+    /* Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .about-bento,
+      .people-layout,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .crest-card {
+        max-width: 340px;
+      }
+
+      .hero-stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-stat:nth-child(2) {
+        border-right: none;
+      }
+
+      .hero-stat:nth-child(-n+2) {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .service-cell:nth-child(3n) {
+        border-right: 1px solid rgba(17, 17, 17, 0.08);
+      }
+
+      .service-cell:nth-child(2n) {
+        border-right: none;
+      }
+
+      .service-cell:nth-last-child(-n+3) {
+        border-bottom: 1px solid rgba(17, 17, 17, 0.08);
+      }
+
+      .service-cell:last-child {
+        border-bottom: none;
+      }
+
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .client-metrics {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 820px) {
+      .nav-links,
+      .nav-cta {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .site-header.menu-open .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.85rem;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background-color: var(--white);
+        padding: 1.15rem 1.5rem 1.35rem;
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .hero-stats,
+      .services-grid,
+      .projects-grid,
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-cell {
+        border-right: none !important;
+        border-bottom: 1px solid rgba(17, 17, 17, 0.08) !important;
+      }
+
+      .service-cell:last-child {
+        border-bottom: none !important;
+      }
+
+      .hero-stat {
+        border-right: none !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .hero-stat:last-child {
+        border-bottom: none;
+      }
+
+      .client-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .client-tile:last-child {
+        grid-column: span 2;
+      }
+    }
+
+    @media print {
+      .site-header, .ticker, .filter-tabs, .copy-btn, .menu-toggle {
+        display: none !important;
+      }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .project-card.hidden { display: flex !important; }
+      .hero, .section-dark, .clients-panel, .vm-vision, .vm-mission, .site-footer {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Sticky Light Masthead (showcases official transparent PNG logo crisply) -->
+  <header class="site-header" id="top">
+    <div class="container nav-bar">
+      <a href="#top" class="brand" aria-label="The Maharashtra Analytica Home">
+        <img src="assets/tma-logo.png" alt="Maharashtra Analytica Logo" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-name" data-i18n="brandName">Maharashtra Analytica</span>
+          <span class="brand-sub" data-i18n="brandSub">Research · Strategy · Analysis</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#leadership" data-i18n="navLeadership">Leadership</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <div class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="mr">मराठी</button>
+        </div>
+        <a href="https://maharashtraanalytica.com/" target="_blank" rel="noopener noreferrer" class="btn btn-dark nav-cta" data-i18n="navSite">
+          Official Site ↗
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Company Name & Logo | 2. Tagline / Slogan | 12. Official Website -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-pill" data-i18n="heroPill">Pune, Maharashtra · Statewide Advisory</span>
+            <h1 data-i18n="heroTitle">The <span>Maharashtra</span> Analytica</h1>
+            <p class="hero-slogan" data-i18n="heroSlogan">
+              “Empowering Leaders · Strengthening Politics · Creating the Future”
+            </p>
+            <p class="hero-lead" data-i18n="heroLead">
+              Built on research, driven by strategy, and guided by analysis—we partner with
+              political parties, candidates, and elected representatives across Maharashtra and
+              India to transform verified ground intelligence into decisive leadership outcomes.
+            </p>
+            <div class="hero-actions">
+              <a href="https://maharashtraanalytica.com/" target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-i18n="heroCtaSite">
+                Visit Official Website ↗
+              </a>
+              <a href="#contact" class="btn btn-outline-light" data-i18n="heroCtaContact">Connect With Us</a>
+            </div>
+          </div>
+
+          <div class="crest-card" aria-label="Official Company Crest">
+            <img src="assets/tma-logo.png" alt="The Maharashtra Analytica Official Logo" class="crest-logo" />
+            <div class="crest-divider"></div>
+            <p class="crest-motto" data-i18n="crestMotto">
+              Built on Research<br />Driven by Strategy<br />Guided by Analysis
+            </p>
+          </div>
+        </div>
+
+        <!-- Real metrics from projectsData.ts -->
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="hero-stat-num">36</span>
+            <div class="hero-stat-text">
+              <strong data-i18n="hs1t">Districts</strong>
+              <span data-i18n="hs1s">Across Maharashtra</span>
+            </div>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">63</span>
+            <div class="hero-stat-text">
+              <strong data-i18n="hs2t">Surveys</strong>
+              <span data-i18n="hs2s">Research Engagements</span>
+            </div>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">07</span>
+            <div class="hero-stat-text">
+              <strong data-i18n="hs3t">Political Parties</strong>
+              <span data-i18n="hs3s">Political Ecosystems</span>
+            </div>
+          </div>
+          <div class="hero-stat">
+            <span class="hero-stat-num">10+</span>
+            <div class="hero-stat-text">
+              <strong data-i18n="hs4t">Years</strong>
+              <span data-i18n="hs4s">Total Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Brand Marquee -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Political Consulting</span><span class="ticker-star">✦</span>
+          <span>Ground Intelligence</span><span class="ticker-star">✦</span>
+          <span>Scientific Surveys</span><span class="ticker-star">✦</span>
+          <span>Campaign Strategy</span><span class="ticker-star">✦</span>
+          <span>Policy &amp; Governance</span><span class="ticker-star">✦</span>
+          <span>Media &amp; Branding</span><span class="ticker-star">✦</span>
+          <span>Data Analytics</span><span class="ticker-star">✦</span>
+        </div>
+        <div class="ticker-group">
+          <span>Political Consulting</span><span class="ticker-star">✦</span>
+          <span>Ground Intelligence</span><span class="ticker-star">✦</span>
+          <span>Scientific Surveys</span><span class="ticker-star">✦</span>
+          <span>Campaign Strategy</span><span class="ticker-star">✦</span>
+          <span>Policy &amp; Governance</span><span class="ticker-star">✦</span>
+          <span>Media &amp; Branding</span><span class="ticker-star">✦</span>
+          <span>Data Analytics</span><span class="ticker-star">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Vision & Mission | 4. About Us -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="aboutEye">About Us · Vision &amp; Mission</span>
+          <h2 data-i18n="aboutTitle">Driving Strategic Transformation in <span class="gold">Maharashtra’s Political Landscape</span></h2>
+        </div>
+
+        <div class="about-bento reveal">
+          <article class="about-card">
+            <div>
+              <p data-i18n="aboutP1">
+                <strong>The Maharashtra Analytica (TMA)</strong> is a research-driven political
+                consulting and management organisation headquartered in Pune, providing leaders,
+                candidates, political parties, and institutions with comprehensive research,
+                data-driven analysis, and strategic advisory.
+              </p>
+              <p data-i18n="aboutP2">
+                By examining evolving political trends, public sentiment, ground realities, and
+                digital media dynamics—and integrating policy research, governance advisory, and
+                performance evaluation—we turn raw field information into clear, evidence-based
+                action that supports informed decision-making and long-term public trust.
+              </p>
+            </div>
+
+            <div class="values-bar">
+              <span class="values-label" data-i18n="valuesLabel">Our Five Core Values</span>
+              <div class="values-row">
+                <span class="value-pill" data-i18n="v1">Honesty</span>
+                <span class="value-pill" data-i18n="v2">Neutrality</span>
+                <span class="value-pill" data-i18n="v3">Integrity</span>
+                <span class="value-pill" data-i18n="v4">Professionalism</span>
+                <span class="value-pill" data-i18n="v5">Excellence</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="mv-stack">
+            <div class="vm-card vm-vision">
+              <span class="vm-kicker" data-i18n="visionKicker">Vision · Future Direction</span>
+              <h3 data-i18n="visionTitle">Beyond Elections. Lasting Impact.</h3>
+              <p data-i18n="visionDesc">
+                To look beyond short-term electoral cycles and strengthen Maharashtra’s political
+                ecosystem through institutional stability, empirical research, public trust, and
+                sustainable citizen-centric governance.
+              </p>
+            </div>
+
+            <div class="vm-card vm-mission">
+              <span class="vm-kicker" data-i18n="missionKicker">Mission · Core Purpose</span>
+              <h3 data-i18n="missionTitle">Insight Into Meaningful Action</h3>
+              <p data-i18n="missionDesc">
+                To transform information into insight, insight into strategy, and strategy into
+                action—equipping leaders and organisations with objective surveys, ground
+                intelligence, and disciplined execution frameworks.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Founder & Leadership | 9. Our Team -->
+    <section class="section section-dark" id="leadership">
+      <div class="container">
+        <div class="section-head section-head-dark reveal">
+          <span class="eyebrow eyebrow-dark" data-i18n="leadEye">Founder, Leadership &amp; Our Team</span>
+          <h2 data-i18n="leadTitle">Strategy Begins with <span class="gold">Understanding.</span></h2>
+          <p data-i18n="leadSub">
+            Visionary leadership backed by specialised research, analytics, strategy, and field
+            operations divisions across all 36 districts.
+          </p>
+        </div>
+
+        <div class="people-layout reveal">
+          <article class="founder-card">
+            <div>
+              <div class="founder-top">
+                <div class="founder-seal" aria-hidden="true">ST</div>
+                <div>
+                  <span class="founder-role" data-i18n="founderRole">Founder &amp; Director</span>
+                  <h3>Sandeep Tikate</h3>
+                </div>
+              </div>
+              <p data-i18n="founderBio">
+                Sandeep Tikate is the visionary Founder &amp; Director of The Maharashtra
+                Analytica, bringing 10+ years of expertise in electoral and political strategy.
+                Unifying deep political insight with rigorous analytical acumen, he guides
+                parties, candidates, and elected leaders toward evidence-based campaign victories
+                and sustainable governance impact.
+              </p>
+            </div>
+            <blockquote class="founder-quote" data-i18n="founderQuote">
+              “Research Strategy Analysis for Leadership.”
+            </blockquote>
+          </article>
+
+          <div class="team-grid">
+            <div class="team-card">
+              <span class="team-idx" data-i18n="tm1i">Division 01</span>
+              <h4 data-i18n="tm1t">Political Research Associates</h4>
+              <p data-i18n="tm1d">
+                Conduct constituency profiling, track evolving local issues, and prepare
+                evidence-based strategic research notes and briefings.
+              </p>
+            </div>
+            <div class="team-card">
+              <span class="team-idx" data-i18n="tm2i">Division 02</span>
+              <h4 data-i18n="tm2t">Data &amp; Intelligence Analysts</h4>
+              <p data-i18n="tm2d">
+                Manage survey datasets, identify voter trends and demographic patterns, and
+                deliver rigorous analytical presentations.
+              </p>
+            </div>
+            <div class="team-card">
+              <span class="team-idx" data-i18n="tm3i">Division 03</span>
+              <h4 data-i18n="tm3t">Political Strategy &amp; Media Desk</h4>
+              <p data-i18n="tm3d">
+                Lead election campaign planning, targeted communication frameworks, digital
+                branding, and decision-support advisory.
+              </p>
+            </div>
+            <div class="team-card">
+              <span class="team-idx" data-i18n="tm4i">Division 04</span>
+              <h4 data-i18n="tm4t">Field &amp; District Operations</h4>
+              <p data-i18n="tm4d">
+                District-level coordinators gathering verified booth-level ground intelligence and
+                public feedback across all 36 districts.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Services (All 9 real TMA Services in a crisp 3x3 grid) -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="srvEye">Our Services</span>
+          <h2 data-i18n="srvTitle">Nine Pillars of <span class="gold">Political Consulting &amp; Intelligence</span></h2>
+        </div>
+
+        <div class="services-grid reveal">
+          <article class="service-cell">
+            <h3 data-i18n="s1t">Political Consulting &amp; Strategic Research</h3>
+            <p data-i18n="s1d">Transforming ground intelligence and trend analysis into high-precision electoral strategy.</p>
+          </article>
+          <article class="service-cell">
+            <h3 data-i18n="s2t">Political Analysis &amp; Ground Intelligence</h3>
+            <p data-i18n="s2d">Systematic field-level assessments of local issues, stakeholder perspectives, and dynamics.</p>
+          </article>
+          <article class="service-cell">
+            <h3 data-i18n="s3t">Political Survey &amp; Public Insights</h3>
+            <p data-i18n="s3d">Structured opinion research and real-time voter sentiment mapping across constituencies.</p>
+          </article>
+          <article class="service-cell">
+            <h3 data-i18n="s4t">Campaign Strategy &amp; Election Execution</h3>
+            <p data-i18n="s4d">Precision messaging, campaign coordination, resource planning, and mobilisation frameworks.</p>
+          </article>
+          <article class="service-cell">
+            <h3 data-i18n="s5t">Leadership &amp; Organisational Excellence</h3>
+            <p data-i18n="s5d">Capacity building, team management, and institutional growth for political leadership.</p>
+          </article>
+          <article class="service-cell">
+            <h3 data-i18n="s6t">Constituency Outreach &amp; Engagement</h3>
+            <p data-i18n="s6d">Structured public consultations and feedback mechanisms for citizen-centric outreach.</p>
+          </article>
+          <article class="service-cell">
+            <h3 data-i18n="s7t">Policy, Governance &amp; Legislative Guidance</h3>
+            <p data-i18n="s7d">Evidence-based policy research, legislative analysis, and administrative advisory.</p>
+          </article>
+          <article class="service-cell">
+            <h3 data-i18n="s8t">Political Evaluation &amp; Improvement System</h3>
+            <p data-i18n="s8d">Measurable performance auditing to identify gaps and drive continuous improvement.</p>
+          </article>
+          <article class="service-cell">
+            <h3 data-i18n="s9t">Media, Communication &amp; Branding</h3>
+            <p data-i18n="s9d">Consistent messaging, media engagement, and digital branding for credible public visibility.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Projects (Completed & Ongoing) | 8. Clients -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-row reveal">
+          <div class="section-head">
+            <span class="eyebrow" data-i18n="projEye">Projects &amp; Case Studies</span>
+            <h2 data-i18n="projTitle">Completed &amp; <span class="gold">Ongoing Initiatives</span></h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="fAll">All</button>
+            <button type="button" class="filter-btn" data-filter="completed" data-i18n="fDone">Completed</button>
+            <button type="button" class="filter-btn" data-filter="ongoing" data-i18n="fLive">Ongoing</button>
+          </div>
+        </div>
+
+        <div class="projects-grid reveal">
+          <article class="project-card" data-status="completed">
+            <div class="project-media">
+              <img src="assets/lok-sabha-c1.png" alt="Lok Sabha Electoral Strategy" />
+              <span class="project-status status-completed" data-i18n="badgeDone">Completed</span>
+              <div class="project-bigstat">
+                <strong>06</strong>
+                <span data-i18n="p1Stat">Lok Sabha Campaigns</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="p1Title">Lok Sabha Electoral Strategy &amp; Campaign Victory</h3>
+              <p data-i18n="p1Desc">
+                Integrated booth-level analysis, sentiment tracking, and tailored messaging across
+                six major urban and rural parliamentary constituencies.
+              </p>
+              <div class="project-result" data-i18n="p1Res">90% accuracy in voter-turnout predictions</div>
+            </div>
+          </article>
+
+          <article class="project-card" data-status="completed">
+            <div class="project-media">
+              <img src="assets/vidhan-sabha-c1.png" alt="Vidhan Sabha Candidate Positioning" />
+              <span class="project-status status-completed" data-i18n="badgeDone">Completed</span>
+              <div class="project-bigstat">
+                <strong>21</strong>
+                <span data-i18n="p2Stat">Assembly Seat Victories</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="p2Title">Vidhan Sabha Positioning &amp; Cadre Mobilisation</h3>
+              <p data-i18n="p2Desc">
+                Conducted 63 structured opinion surveys, reinforced booth committees, and engineered
+                issue-specific messaging across 21 contested assembly seats.
+              </p>
+              <div class="project-result" data-i18n="p2Res">Victories across 21 contested assembly seats</div>
+            </div>
+          </article>
+
+          <article class="project-card" data-status="ongoing">
+            <div class="project-media">
+              <img src="assets/zilla-parishad-c1.png" alt="Municipal and Zilla Parishad Ground Intelligence" />
+              <span class="project-status status-ongoing" data-i18n="badgeLive">Ongoing</span>
+              <div class="project-bigstat">
+                <strong>72</strong>
+                <span data-i18n="p3Stat">Local Leaders Supported</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 data-i18n="p3Title">Municipal &amp; Zilla Parishad Ground Intelligence</h3>
+              <p data-i18n="p3Desc">
+                Continuous digital feedback and grassroots tracking supporting 40 Municipal
+                Councillors and 32 Zilla Parishad Members across all 36 districts.
+              </p>
+              <div class="project-result" data-i18n="p3Res">Active network spanning 36 Maharashtra districts</div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 8. Clients — Exact numbers from projectsData.ts -->
+        <div class="clients-panel reveal" id="clients">
+          <div class="clients-head">
+            <div>
+              <span class="eyebrow eyebrow-dark" data-i18n="cliEye">Clients &amp; Political Engagements</span>
+              <h3 data-i18n="cliTitle">Advising Across 07 Political Parties &amp; Ecosystems</h3>
+            </div>
+            <p class="clients-note" data-i18n="cliNote">
+              To safeguard strategic confidentiality, individual client names and party mandates
+              are kept strictly private.
+            </p>
+          </div>
+          <div class="client-metrics">
+            <div class="client-tile">
+              <strong>06</strong>
+              <span data-i18n="c1">Lok Sabha Candidates</span>
+            </div>
+            <div class="client-tile">
+              <strong>21</strong>
+              <span data-i18n="c2">Vidhan Sabha Candidates</span>
+            </div>
+            <div class="client-tile">
+              <strong>40</strong>
+              <span data-i18n="c3">Municipal Councillors</span>
+            </div>
+            <div class="client-tile">
+              <strong>32</strong>
+              <span data-i18n="c4">Zilla Parishad Members</span>
+            </div>
+            <div class="client-tile">
+              <strong>48</strong>
+              <span data-i18n="c5">Other Politicians</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Contact Details | 11. Social Media Links | 12. Official Website -->
+    <section class="section section-white" id="contact">
+      <div class="container">
+        <div class="contact-grid reveal">
+          <div class="contact-left">
+            <span class="eyebrow" data-i18n="conEye">Contact · Social · Website</span>
+            <h2 data-i18n="conTitle">Connect With The Maharashtra Analytica</h2>
+            <p data-i18n="conDesc">
+              Reach our Pune headquarters directly for political consulting, constituency surveys,
+              strategic briefings, or media enquiries.
+            </p>
+
+            <div class="contact-actions">
+              <a href="https://maharashtraanalytica.com/" target="_blank" rel="noopener noreferrer" class="btn btn-gold" data-i18n="conSiteBtn">
+                maharashtraanalytica.com ↗
+              </a>
+              <a href="https://wa.me/919766761150" target="_blank" rel="noopener noreferrer" class="btn btn-dark" data-i18n="conWaBtn">
+                WhatsApp Us
+              </a>
+            </div>
+
+            <div class="social-block">
+              <span class="social-title" data-i18n="socTitle">Official Social Media Handles</span>
+              <div class="social-grid">
+                <a href="https://www.linkedin.com/company/the-maharashtra-analytica/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.75a1.45 1.45 0 1 0 0 2.9 1.45 1.45 0 0 0 0-2.9z"/></svg>
+                  LinkedIn
+                </a>
+                <a href="https://www.instagram.com/themaharashtraanalytica/" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                  Instagram
+                </a>
+                <a href="https://www.facebook.com/profile.php?id=61587808090746" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z"/></svg>
+                  Facebook
+                </a>
+                <a href="https://x.com/MahaAnalytica" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="X Twitter">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                  X (Twitter)
+                </a>
+                <a href="https://www.youtube.com/@Maharashtra_Analytica" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                  YouTube
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <div class="c-card">
+              <div class="c-main">
+                <span class="c-icon" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                <div>
+                  <span class="c-label" data-i18n="lblPhone">Phone</span>
+                  <div class="c-val"><a href="tel:+919766761150">+91-9766761150</a></div>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" data-copy="+91-9766761150">Copy</button>
+            </div>
+
+            <div class="c-card">
+              <div class="c-main">
+                <span class="c-icon" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <div>
+                  <span class="c-label" data-i18n="lblEmail">Email</span>
+                  <div class="c-val"><a href="mailto:maharashtraanalytica@gmail.com">maharashtraanalytica@gmail.com</a></div>
+                </div>
+              </div>
+              <button type="button" class="copy-btn" data-copy="maharashtraanalytica@gmail.com">Copy</button>
+            </div>
+
+            <div class="c-card">
+              <div class="c-main">
+                <span class="c-icon" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <span class="c-label" data-i18n="lblAddr">Office Address · Deccan, Pune</span>
+                  <div class="c-val" data-i18n="valAddr">
+                    OFF NO, CTS, Shree Sai Tower, 273, 15, NC Kelkar Road, Narayan Peth, Pune, Maharashtra 411030
+                  </div>
+                </div>
+              </div>
+              <a href="https://maps.app.goo.gl/ebgV1WcQ496ZQ65t9" target="_blank" rel="noopener noreferrer" class="copy-btn" style="text-decoration:none;">Map ↗</a>
+            </div>
+
+            <div class="c-card">
+              <div class="c-main">
+                <span class="c-icon" aria-hidden="true">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </span>
+                <div>
+                  <span class="c-label" data-i18n="lblWeb">Official Website</span>
+                  <div class="c-val">
+                    <a href="https://maharashtraanalytica.com/" target="_blank" rel="noopener noreferrer">https://maharashtraanalytica.com</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© <span id="year">2026</span> The Maharashtra Analytica. All Rights Reserved.</div>
+      <div class="footer-links">
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#leadership" data-i18n="navLeadership">Leadership</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#projects" data-i18n="navProjects">Projects</a>
+        <a href="https://maharashtraanalytica.com/" target="_blank" rel="noopener noreferrer">maharashtraanalytica.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const mr = {
+        brandName: "महाराष्ट्र ॲनालिटिका",
+        brandSub: "संशोधन · रणनीती · विश्लेषण",
+        navAbout: "आमच्याबद्दल",
+        navLeadership: "नेतृत्व",
+        navServices: "सेवा",
+        navProjects: "प्रकल्प",
+        navContact: "संपर्क",
+        navSite: "मुख्य वेबसाइट ↗",
+        heroPill: "पुणे, महाराष्ट्र · राज्यव्यापी सल्लागार",
+        heroTitle: "द <span>महाराष्ट्र</span> ॲनालिटिका",
+        heroSlogan: "“नेत्यांचे सक्षमीकरण · राजकारणाची मजबुती · भविष्याची निर्मिती”",
+        heroLead:
+          "संशोधनावर आधारित, रणनीतीने प्रेरित आणि विश्लेषणाने मार्गदर्शित — महाराष्ट्र व भारतातील राजकीय पक्ष, उमेदवार आणि लोकप्रतिनिधींसाठी प्रत्यक्ष माहितीचे प्रभावी नेतृत्वात रूपांतर करणारी संस्था.",
+        heroCtaSite: "मुख्य वेबसाइटला भेट द्या ↗",
+        heroCtaContact: "संपर्क साधा",
+        crestMotto: "संशोधनावर आधारित<br />रणनीतीने प्रेरित<br />विश्लेषणाने मार्गदर्शित",
+        hs1t: "जिल्हे", hs1s: "संपूर्ण महाराष्ट्रात",
+        hs2t: "सर्वेक्षणे", hs2s: "संशोधन उपक्रम",
+        hs3t: "राजकीय पक्ष", hs3s: "विविध राजकीय प्रवाह",
+        hs4t: "वर्षे", hs4s: "एकूण अनुभव",
+        aboutEye: "आमच्याबद्दल · ध्येय व उद्दिष्ट",
+        aboutTitle: "महाराष्ट्राच्या राजकीय क्षेत्रात <span class=\"gold\">रणनीतीक परिवर्तन</span>",
+        aboutP1:
+          "<strong>द महाराष्ट्र ॲनालिटिका (TMA)</strong> ही पुणे येथे मुख्यालय असलेली एक संशोधन-आधारित राजकीय सल्लागार आणि व्यवस्थापन संस्था आहे. आम्ही नेते, उमेदवार, राजकीय पक्ष व संस्थांना सर्वसमावेशक संशोधन, डेटा विश्लेषण आणि धोरणात्मक सल्ला देतो.",
+        aboutP2:
+          "बदलते राजकीय प्रवाह, जनमताची दिशा, प्रत्यक्ष मैदानी वास्तव आणि डिजिटल माध्यमांचे विश्लेषण तसेच धोरणात्मक सल्ला व कामगिरी मूल्यमापन यांची सांगड घालून आम्ही निर्णयक्षमतेसाठी विश्वासार्ह उपाय प्रदान करतो.",
+        valuesLabel: "आमची पाच मुख्य मूल्ये",
+        v1: "प्रामाणिकपणा", v2: "तटस्थता", v3: "नीतिमत्ता", v4: "व्यावसायिकता", v5: "उत्कृष्टता",
+        visionKicker: "ध्येय · भविष्यातील दिशा (Vision)",
+        visionTitle: "निवडणुकांपलीकडे दीर्घकालीन प्रभाव",
+        visionDesc:
+          "निवडणूक चक्रांपलीकडे विचार करून संस्थात्मक स्थैर्य, तथ्यपूर्ण संशोधन, जनतेचा विश्वास आणि लोककेंद्री प्रशासनाद्वारे महाराष्ट्रातील राजकीय व्यवस्था अधिक सक्षम करणे.",
+        missionKicker: "उद्दिष्ट · मूळ कार्य (Mission)",
+        missionTitle: "माहिती ते अर्थपूर्ण कृती",
+        missionDesc:
+          "माहितीचे अंतर्दृष्टीत, अंतर्दृष्टीचे रणनीतीत आणि रणनीतीचे प्रभावी कृतीत रूपांतर करून नेत्यांना अचूक सर्वेक्षणे, मैदानी माहिती आणि शिस्तबद्ध अंमलबजावणी प्रणाली देणे.",
+        leadEye: "संस्थापक, नेतृत्व व आमची टीम",
+        leadTitle: "रणनीतीची सुरुवात <span class=\"gold\">समजुतीने होते.</span>",
+        leadSub: "सर्व ३६ जिल्ह्यांमध्ये कार्यरत असलेले संशोधन, डेटा विश्लेषण, रणनीती आणि फील्ड ऑपरेशन्स विभाग.",
+        founderRole: "संस्थापक आणि संचालक",
+        founderBio:
+          "संदीप टिकटे हे द महाराष्ट्र ॲनालिटिकाचे संस्थापक व संचालक असून त्यांना निवडणूक आणि राजकीय रणनीती क्षेत्रातील १०+ वर्षांचा अनुभव आहे. राजकीय जाण आणि कठोर विश्लेषणात्मक दृष्टी यांच्या संयोगाने ते पक्ष, उमेदवार आणि लोकप्रतिनिधींना तथ्यपूर्ण यशाकडे मार्गदर्शन करतात.",
+        founderQuote: "“नेतृत्वासाठी संशोधन, रणनीती आणि विश्लेषण.”",
+        tm1i: "विभाग ०१", tm1t: "राजकीय संशोधन विभाग", tm1d: "मतदारसंघाचा अभ्यास, स्थानिक प्रश्नांचा मागोवा आणि तथ्यपूर्ण संशोधन अहवाल तयार करणे.",
+        tm2i: "विभाग ०२", tm2t: "डेटा व विश्लेषण तज्ज्ञ", tm2d: "सर्वेक्षण डेटाचे विश्लेषण, मतदारांचे प्रवाह ओळखणे आणि अचूक सादरीकरण तयार करणे.",
+        tm3i: "विभाग ०३", tm3t: "रणनीती व मीडिया कक्ष", tm3d: "प्रचार नियोजन, संदेश रचना, डिजिटल ब्रँडिंग आणि निर्णय-सहाय्यक सल्ला देणे.",
+        tm4i: "विभाग ०४", tm4t: "फील्ड व जिल्हा ऑपरेशन्स", tm4d: "सर्व ३६ जिल्ह्यांमध्ये बूथ-स्तरीय माहिती व जनतेचा प्रत्यक्ष अभिप्राय संकलित करणे.",
+        srvEye: "आमच्या सेवा",
+        srvTitle: "राजकीय सल्ला आणि विश्लेषणाचे <span class=\"gold\">९ प्रमुख आधारस्तंभ</span>",
+        s1t: "राजकीय सल्ला व धोरणात्मक संशोधन", s1d: "प्रत्यक्ष माहिती व राजकीय प्रवाहांच्या आधारे अचूक निवडणूक रणनीती तयार करणे.",
+        s2t: "राजकीय विश्लेषण व ग्राउंड इंटेलिजन्स", s2d: "स्थानिक प्रश्न, भागधारकांचे मत आणि परिस्थितीचा पद्धतशीर क्षेत्रीय अभ्यास.",
+        s3t: "राजकीय सर्वेक्षणे व जनमत अंतर्दृष्टी", s3d: "शास्त्रशुद्ध जनमत चाचण्या आणि मतदारसंघातील भावनांचे वास्तविक मापन.",
+        s4t: "प्रचार रणनीती व निवडणूक अंमलबजावणी", s4d: "अचूक संदेश, समन्वय, संसाधन नियोजन आणि प्रभावी प्रचार यंत्रणा.",
+        s5t: "नेतृत्व व संघटनात्मक विकास", s5d: "क्षमता बांधणी, टीम व्यवस्थापन आणि राजकीय संघटनांचे सक्षमीकरण.",
+        s6t: "मतदारसंघ संपर्क व लोकसहभाग", s6d: "लोककेंद्री प्रशासनासाठी सार्वजनिक संवाद आणि अभिप्राय यंत्रणा.",
+        s7t: "धोरण, प्रशासन व विधिमंडळ मार्गदर्शन", s7d: "तथ्यपूर्ण धोरणात्मक संशोधन, कायदेविषयक अभ्यास आणि प्रशासन सल्ला.",
+        s8t: "राजकीय मूल्यमापन व सुधारणा प्रणाली", s8d: "कामगिरीचे मोजमाप करून उणिवा शोधणे व सातत्यपूर्ण सुधारणा सुचवणे.",
+        s9t: "मीडिया, संवाद व ब्रँडिंग", s9d: "सुसंगत संदेश, मीडिया समन्वय आणि विश्वासार्ह डिजिटल प्रतिमा उभारणी.",
+        projEye: "प्रकल्प व केस स्टडीज",
+        projTitle: "पूर्ण झालेले व <span class=\"gold\">सुरू असलेले प्रकल्प</span>",
+        fAll: "सर्व", fDone: "पूर्ण झालेले", fLive: "सुरू असलेले",
+        badgeDone: "पूर्ण", badgeLive: "सुरू",
+        p1Stat: "लोकसभा मोहिमा", p1Title: "लोकसभा निवडणूक रणनीती व प्रचार विजय",
+        p1Desc: "सहा प्रमुख शहरी व ग्रामीण लोकसभा मतदारसंघांमध्ये बूथ विश्लेषण, जनमत मापन आणि प्रभावी प्रचार रणनीती.",
+        p1Res: "मतदान टक्केवारीच्या अंदाजात ९०% अचूकता",
+        p2Stat: "विधानसभा विजय", p2Title: "विधानसभा उमेदवार प्रतिमा व कार्यकर्ता समन्वय",
+        p2Desc: "६३ शास्त्रशुद्ध सर्वेक्षणे, बूथ समित्यांचे बळकटीकरण आणि स्थानिक प्रश्नांवर आधारित संदेश रचना.",
+        p2Res: "२१ विधानसभा मतदारसंघांमध्ये विजय",
+        p3Stat: "स्थानिक प्रतिनिधी सहाय्य", p3Title: "महानगरपालिका व जिल्हा परिषद माहिती जाळे",
+        p3Desc: "सर्व ३६ जिल्ह्यांतील ४० नगरसेवक आणि ३२ जिल्हा परिषद सदस्यांसाठी डिजिटल अभिप्राय व क्षेत्रीय माहिती संकलन.",
+        p3Res: "संपूर्ण महाराष्ट्रातील ३६ जिल्ह्यांमध्ये सक्रिय",
+        cliEye: "क्लायंट्स व राजकीय भागीदारी",
+        cliTitle: "०७ राजकीय पक्ष व विविध स्तरांवरील नेतृत्वासह कार्य",
+        cliNote: "निवडणूक गोपनीयतेचे रक्षण करण्यासाठी वैयक्तिक क्लायंट्स आणि पक्षांची नावे सार्वजनिक केली जात नाहीत.",
+        c1: "लोकसभा उमेदवार", c2: "विधानसभा उमेदवार", c3: "नगरसेवक", c4: "जिल्हा परिषद सदस्य", c5: "इतर लोकप्रतिनिधी",
+        conEye: "संपर्क · सोशल मीडिया · वेबसाइट",
+        conTitle: "द महाराष्ट्र ॲनालिटिकाशी संपर्क साधा",
+        conDesc: "राजकीय सल्ला, मतदारसंघ सर्वेक्षण किंवा धोरणात्मक चर्चेसाठी आमच्या पुणे कार्यालयाशी थेट संपर्क साधा.",
+        conSiteBtn: "maharashtraanalytica.com ↗",
+        conWaBtn: "WhatsApp वर संपर्क",
+        socTitle: "अधिकृत सोशल मीडिया लिंक्स",
+        lblPhone: "दूरध्वनी / फोन",
+        lblEmail: "ई-मेल",
+        lblAddr: "कार्यालयाचा पत्ता · डेक्कन, पुणे",
+        valAddr: "ऑफिस क्र., सीटीएस, श्री साई टॉवर, २७३, १५, एन. सी. केळकर रोड, नारायण पेठ, पुणे, महाराष्ट्र ४११०३०",
+        lblWeb: "मुख्य वेबसाइट"
+      };
+
+      const nodes = document.querySelectorAll("[data-i18n]");
+      const en = {};
+      nodes.forEach((n) => (en[n.getAttribute("data-i18n")] = n.innerHTML));
+
+      const langBtns = document.querySelectorAll(".lang-btn");
+      langBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const lang = btn.getAttribute("data-lang");
+          document.documentElement.lang = lang === "mr" ? "mr" : "en";
+          langBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          nodes.forEach((n) => {
+            const k = n.getAttribute("data-i18n");
+            n.innerHTML = lang === "mr" && mr[k] ? mr[k] : en[k];
+          });
+        });
+      });
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      const header = document.querySelector(".site-header");
+      window.addEventListener("scroll", () => header.classList.toggle("scrolled", window.scrollY > 10), { passive: true });
+
+      const menuToggle = document.getElementById("menuToggle");
+      const navLinks = document.querySelectorAll(".nav-links a");
+      menuToggle.addEventListener("click", () => {
+        const open = header.classList.toggle("menu-open");
+        menuToggle.setAttribute("aria-expanded", String(open));
+      });
+      navLinks.forEach((l) => l.addEventListener("click", () => {
+        header.classList.remove("menu-open");
+        menuToggle.setAttribute("aria-expanded", "false");
+      }));
+
+      // Active nav state
+      const sections = document.querySelectorAll("main section[id]");
+      const secObs = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const id = entry.target.id;
+          navLinks.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === `#${id}`));
+        });
+      }, { rootMargin: "-40% 0px -50% 0px" });
+      sections.forEach((s) => secObs.observe(s));
+
+      // Project filters
+      const fBtns = document.querySelectorAll(".filter-btn");
+      const pCards = document.querySelectorAll(".project-card");
+      fBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const f = btn.getAttribute("data-filter");
+          fBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          pCards.forEach((c) => c.classList.toggle("hidden", f !== "all" && c.getAttribute("data-status") !== f));
+        });
+      });
+
+      // Scroll reveal
+      const reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const rObs = new IntersectionObserver((entries, obs) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("visible");
+              obs.unobserve(e.target);
+            }
+          });
+        }, { threshold: 0.08 });
+        reveals.forEach((el) => rObs.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("visible"));
+      }
+
+      // Copy buttons
+      document.querySelectorAll("button.copy-btn[data-copy]").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const v = btn.getAttribute("data-copy");
+          try {
+            await navigator.clipboard.writeText(v);
+          } catch {
+            const t = document.createElement("textarea");
+            t.value = v;
+            document.body.appendChild(t);
+            t.select();
+            document.execCommand("copy");
+            document.body.removeChild(t);
+          }
+          const old = btn.textContent;
+          btn.textContent = "Copied";
+          btn.classList.add("copied");
+          setTimeout(() => { btn.textContent = old; btn.classList.remove("copied"); }, 1600);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
