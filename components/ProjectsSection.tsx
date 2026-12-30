@@ -8,9 +8,9 @@ export default function ProjectsSection() {
   const { t } = useLanguage();
 
   return (
-    <section id="projects" className="py-12 md:py-16">
+    <section id="projects" className="py-8 md:py-10">
       <div className="tma-container">
-        <div className="mb-8 max-w-[680px]">
+        <div className="mb-5 max-w-[680px]">
           <span className="eyebrow">{t.projects.eyebrow}</span>
           <h2 className="font-tma-serif mt-2 text-[clamp(1.9rem,3.3vw,2.75rem)] font-medium leading-[1.12] tracking-[-0.025em] text-[#111111]">
             {t.projects.titleBefore}
@@ -65,9 +65,9 @@ export default function ProjectsSection() {
         {/* Clients & Political Engagements Panel */}
         <div
           id="clients"
-          className="print-preserve mt-7 rounded-[24px] border border-[#f5c800]/28 bg-[#171715] p-7 text-white shadow-[0_24px_65px_rgba(24,20,13,0.14)] md:p-8"
+          className="print-preserve mt-5 rounded-[24px] border border-[#f5c800]/28 bg-[#171715] p-5 text-white shadow-[0_24px_65px_rgba(24,20,13,0.14)] md:p-6"
         >
-          <div className="mb-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
+          <div className="mb-4 flex flex-wrap items-end justify-between gap-x-8 gap-y-2.5">
             <div>
               <span className="eyebrow eyebrow-dark">{t.projects.clientsEyebrow}</span>
               <h3 className="font-tma-serif mt-1.5 text-[24px] font-semibold text-white">

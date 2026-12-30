@@ -8,10 +8,10 @@ export default function FounderSection() {
   return (
     <section
       id="leadership"
-      className="print-preserve section-dark-grid relative overflow-hidden bg-[#0d0d0d] py-12 text-white/85 md:py-16"
+      className="print-preserve section-dark-grid relative overflow-hidden bg-[#0d0d0d] py-8 text-white/85 md:py-10"
     >
       <div className="tma-container relative z-10">
-        <div className="mb-8 max-w-[680px]">
+        <div className="mb-5 max-w-[680px]">
           <span className="eyebrow eyebrow-dark">{t.founder.eyebrow}</span>
           <h2 className="font-tma-serif mt-2 text-[clamp(1.9rem,3.3vw,2.75rem)] font-medium leading-[1.12] tracking-[-0.025em] text-white">
             {t.founder.titleBefore}
@@ -22,7 +22,7 @@ export default function FounderSection() {
 
         <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2">
           {/* Left: Founder Card (matched warm cream + 4px yellow bar) */}
-          <article className="relative flex h-full flex-col justify-between overflow-hidden rounded-[24px] border border-black/12 bg-[#faf7f2] py-8 pr-8 pl-9 text-[#111111] shadow-[0_20px_50px_rgba(0,0,0,0.38)]">
+          <article className="relative flex h-full flex-col justify-between overflow-hidden rounded-[24px] border border-black/12 bg-[#faf7f2] py-6 pr-6 pl-7 text-[#111111] shadow-[0_20px_50px_rgba(0,0,0,0.38)]">
             <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-[#f5c800]" />
             <div>
               <div className="mb-4.5 flex items-center gap-4">
@@ -65,7 +65,7 @@ export default function FounderSection() {
           </article>
 
           {/* Right: Founder's Message Card (equal height, no signature block) */}
-          <article className="relative flex h-full flex-col justify-center overflow-hidden rounded-[24px] border border-black/12 bg-[#faf7f2] py-8 pr-8 pl-9 text-[#111111] shadow-[0_20px_50px_rgba(0,0,0,0.38)]">
+          <article className="relative flex h-full flex-col justify-center overflow-hidden rounded-[24px] border border-black/12 bg-[#faf7f2] py-6 pr-6 pl-7 text-[#111111] shadow-[0_20px_50px_rgba(0,0,0,0.38)]">
             <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-[#f5c800]" />
             <div>
               <span className="mb-2 block text-[11px] font-bold uppercase tracking-[0.22em] text-[#b87931]">

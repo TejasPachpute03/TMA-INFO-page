@@ -13,10 +13,10 @@ export default function ServicesSection() {
   return (
     <section
       id="services"
-      className="services-backdrop relative isolate overflow-hidden border-y border-[#df8b00]/22 bg-[#fbf7ef] py-11 md:py-14"
+      className="services-backdrop relative isolate overflow-hidden border-y border-[#df8b00]/22 bg-[#fbf7ef] py-8 md:py-10"
     >
       <div className="tma-container">
-        <div className="mx-auto mb-7 max-w-[720px] text-center">
+        <div className="mx-auto mb-5 max-w-[720px] text-center">
           <span className="eyebrow justify-center">{t.services.eyebrow}</span>
           <h2 className="font-tma-serif mt-2 text-[clamp(1.9rem,3.3vw,2.75rem)] font-medium leading-[1.12] tracking-[-0.025em] text-[#111111]">
             {t.services.titleBefore}

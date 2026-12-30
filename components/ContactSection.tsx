@@ -70,7 +70,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="border-y border-black/10 bg-white py-12 md:py-16">
+    <section id="contact" className="border-y border-black/10 bg-white py-8 md:py-10">
       <div className="tma-container">
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-11">
           {/* Left: Official Website, WhatsApp, Icon-Only Socials */}
@@ -123,9 +123,9 @@ export default function ContactSection() {
           </div>
 
           {/* Right: Contact Cards */}
-          <div className="grid gap-3">
+          <div className="grid gap-2.5">
             {/* Phone */}
-            <div className="flex items-start justify-between gap-3 rounded-2xl border border-black/10 bg-[#faf7f2] px-4.5 py-4 transition hover:border-[#f5c800]">
+            <div className="flex items-start justify-between gap-3 rounded-2xl border border-black/10 bg-[#faf7f2] px-4 py-3 transition hover:border-[#f5c800]">
               <div className="flex min-w-0 items-start gap-3">
                 <span className="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[10px] bg-[#111111] text-[#f5c800]">
                   <Phone size={17} />
@@ -156,7 +156,7 @@ export default function ContactSection() {
             </div>
 
             {/* Email */}
-            <div className="flex items-start justify-between gap-3 rounded-2xl border border-black/10 bg-[#faf7f2] px-4.5 py-4 transition hover:border-[#f5c800]">
+            <div className="flex items-start justify-between gap-3 rounded-2xl border border-black/10 bg-[#faf7f2] px-4 py-3 transition hover:border-[#f5c800]">
               <div className="flex min-w-0 items-start gap-3">
                 <span className="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[10px] bg-[#111111] text-[#f5c800]">
                   <Mail size={17} />
@@ -187,7 +187,7 @@ export default function ContactSection() {
             </div>
 
             {/* Address */}
-            <div className="flex items-start justify-between gap-3 rounded-2xl border border-black/10 bg-[#faf7f2] px-4.5 py-4 transition hover:border-[#f5c800]">
+            <div className="flex items-start justify-between gap-3 rounded-2xl border border-black/10 bg-[#faf7f2] px-4 py-3 transition hover:border-[#f5c800]">
               <div className="flex min-w-0 items-start gap-3">
                 <span className="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[10px] bg-[#111111] text-[#f5c800]">
                   <MapPin size={17} />
@@ -212,7 +212,7 @@ export default function ContactSection() {
             </div>
 
             {/* Website */}
-            <div className="flex items-start gap-3 rounded-2xl border border-black/10 bg-[#faf7f2] px-4.5 py-4 transition hover:border-[#f5c800]">
+            <div className="flex items-start gap-3 rounded-2xl border border-black/10 bg-[#faf7f2] px-4 py-3 transition hover:border-[#f5c800]">
               <span className="grid h-[38px] w-[38px] shrink-0 place-items-center rounded-[10px] bg-[#111111] text-[#f5c800]">
                 <Globe size={17} />
               </span>

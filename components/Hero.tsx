@@ -8,7 +8,7 @@ export default function Hero() {
   const { t } = useLanguage();
 
   return (
-    <section className="print-preserve relative isolate -mt-3 overflow-hidden bg-[#050505] pt-14 pb-10 text-white md:-mt-4 md:pt-20 md:pb-12">
+    <section className="print-preserve relative isolate -mt-3 overflow-hidden bg-[#050505] pt-10 pb-7 text-white md:-mt-4 md:pt-14 md:pb-9">
       {/* Background image */}
       <div
         aria-hidden="true"
@@ -100,13 +100,13 @@ export default function Hero() {
         </div>
 
         {/* Bottom 5-Stat KPI Strip (includes 90%+ Win Rate) */}
-        <div className="mt-10 grid grid-cols-1 overflow-hidden rounded-2xl border border-white/14 bg-[#0e0e0d]/72 backdrop-blur-md sm:grid-cols-2 lg:grid-cols-5">
+        <div className="mt-7 grid grid-cols-1 overflow-hidden rounded-2xl border border-white/14 bg-[#0e0e0d]/72 backdrop-blur-md sm:grid-cols-2 lg:grid-cols-5">
           {t.hero.stats.map((stat, idx) => {
             const isLast = idx === t.hero.stats.length - 1;
             return (
               <div
                 key={stat.label}
-                className={`flex min-w-0 items-center gap-3 border-b border-white/10 px-4 py-4.5 sm:px-5 lg:border-b-0 lg:border-r lg:last:border-r-0 ${
+                className={`flex min-w-0 items-center gap-3 border-b border-white/10 px-4 py-3.5 sm:px-5 lg:border-b-0 lg:border-r lg:last:border-r-0 ${
                   isLast ? "border-b-0 sm:col-span-2 sm:justify-center lg:col-span-1 lg:justify-start" : ""
                 } ${idx % 2 === 1 ? "sm:border-r-0 lg:border-r" : "sm:border-r"}`}
               >
