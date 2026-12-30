@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+:root {
+  --gold: #f5c800;
+  --gold-hover: #eab900;
+  --gold-gradient-edge: #d4af37;
+  --gold-deep: #b38b00;
+  --gold-warm: #df8b00;
+  --bronze: #b87931;
+  --bronze-dark: #8a6230;
+  --obsidian: #050505;
+  --dark-section: #0d0d0d;
+  --charcoal: #111111;
+  --cream: #faf7f2;
+  --cream-deep: #f4f0e7;
+  --slate-50: #f8fafc;
+  --slate-200: #e2e8f0;
+  --ink: #111111;
+  --ink-body: #333333;
+  --ink-muted: #526078;
+  --line: rgba(17, 17, 17, 0.1);
+  --line-strong: rgba(17, 17, 17, 0.18);
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, var(--font-devanagari), "Noto Sans Devanagari", serif;
+  --font-sans: Arial, Helvetica, ui-sans-serif, system-ui, var(--font-devanagari), "Noto Sans Devanagari", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--cream);
+  color: var(--ink-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--charcoal);
+}
+
+.tma-container {
+  width: min(100% - 2.5rem, 1180px);
+  margin-inline: auto;
+}
+
+.font-tma-serif {
+  font-family: var(--font-serif);
+}
+
+.font-tma-sans {
+  font-family: var(--font-sans);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--bronze-dark);
+}
+
+.eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 2px;
+  background-color: var(--gold);
+}
+
+.eyebrow-dark {
+  color: var(--gold);
+}
+
+.section-dark-grid::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.055;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.6) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.6) 1px, transparent 1px);
+  background-size: 52px 52px;
+  pointer-events: none;
+}
+
+.services-backdrop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: url("/images/services-bg.png") center / cover no-repeat;
+  opacity: 0.96;
+}
+
+.services-backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(ellipse 68% 58% at 50% 54%, rgba(255, 253, 248, 0.56) 0%, rgba(255, 251, 242, 0.16) 100%),
+    linear-gradient(180deg, rgba(255, 252, 245, 0.45) 0%, rgba(255, 252, 245, 0.12) 45%, rgba(255, 252, 245, 0.3) 100%);
+  pointer-events: none;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-preserve {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
