@@ -6,7 +6,7 @@ import { Menu, X } from "lucide-react";
 import { SITE_URL } from "@/data/content";
 import { useLanguage } from "./LanguageContext";
 
-const NAV_IDS = ["vision-mission", "leadership", "services", "projects", "contact"] as const;
+const NAV_IDS = ["about", "vision-mission", "leadership", "services", "projects", "contact"] as const;
 
 export default function Header() {
   const { lang, setLang, t } = useLanguage();
@@ -38,6 +38,7 @@ export default function Header() {
   }, []);
 
   const navItems = [
+    { id: "about", label: t.nav.about },
     { id: "vision-mission", label: t.nav.vision },
     { id: "leadership", label: t.nav.leadership },
     { id: "services", label: t.nav.services },

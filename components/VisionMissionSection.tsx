@@ -23,7 +23,7 @@ export default function VisionMissionSection() {
   ];
 
   return (
-    <section id="vision-mission" className="py-8 md:py-10">
+    <section id="vision-mission" className="border-t border-black/10 bg-white py-8 md:py-10">
       <div className="tma-container">
         <div className="mb-5 max-w-[680px]">
           <span className="eyebrow">{t.visionMission.eyebrow}</span>

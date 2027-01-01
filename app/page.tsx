@@ -1,6 +1,7 @@
 import { LanguageProvider } from "@/components/LanguageContext";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
+import AboutSection from "@/components/AboutSection";
 import VisionMissionSection from "@/components/VisionMissionSection";
 import FounderSection from "@/components/FounderSection";
 import ServicesSection from "@/components/ServicesSection";
@@ -14,6 +15,7 @@ export default function HomePage() {
       <Header />
       <main>
         <Hero />
+        <AboutSection />
         <VisionMissionSection />
         <FounderSection />
         <ServicesSection />

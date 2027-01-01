@@ -15,15 +15,6 @@ export const SOCIAL_LINKS = [
   { name: "YouTube", href: "https://www.youtube.com/@Maharashtra_Analytica", key: "youtube" },
 ] as const;
 
-export const PRINCIPLE_MEDIA = [
-  { key: "stability", image: "/images/value-integrity.png", position: "center 45%" },
-  { key: "trust", image: "/images/value-honesty.png", position: "center center" },
-  { key: "engagement", image: "/images/constituency-outreach-c6.png", position: "center 22%" },
-  { key: "evidence", image: "/images/value-professionalism.png", position: "center 35%" },
-  { key: "transparency", image: "/images/value-neutrality.png", position: "center 40%" },
-  { key: "improvement", image: "/images/value-excellence.png", position: "center 48%" },
-] as const;
-
 export const SERVICE_IMAGES = [
   "/images/political-consulting-c1.png",
   "/images/political-analysis-ground-intelligence.png",
@@ -45,6 +36,7 @@ export const PROJECT_IMAGES = [
 export const CONTENT = {
   en: {
     nav: {
+      about: "About",
       vision: "Vision & Mission",
       leadership: "Leadership",
       services: "Services",
@@ -71,6 +63,15 @@ export const CONTENT = {
         { num: "07", label: "Political Parties", sub: "Political Ecosystems" },
         { num: "10+", label: "Years", sub: "Total Experience" },
         { num: "90%+", label: "Win Rate", sub: "Recorded Outcome" },
+      ],
+    },
+    about: {
+      eyebrow: "About Us",
+      titleBefore: "Driving Strategic Transformation in ",
+      titleAccent: "Maharashtra’s Political Landscape",
+      paragraphs: [
+        "The Maharashtra Analytica is a Political Consulting and Management Organisation in Maharashtra, Providing Leaders, Candidates, Political Parties, and Institutions with Comprehensive Research, Data-Driven Analysis, and Strategic Advisory.",
+        "By Examining Evolving Political Trends, Public Sentiment, Ground Realities, and Digital Media Dynamics, we Deliver Evidence-Based Insights and Strategic Solutions that Support Informed Decision-Making and Effective Political Management.",
       ],
     },
     visionMission: {
@@ -219,6 +220,7 @@ export const CONTENT = {
   },
   mr: {
     nav: {
+      about: "आमच्याबद्दल",
       vision: "ध्येय व उद्दिष्ट",
       leadership: "नेतृत्व",
       services: "सेवा",
@@ -245,6 +247,15 @@ export const CONTENT = {
         { num: "07", label: "राजकीय पक्ष", sub: "विविध राजकीय प्रवाह" },
         { num: "10+", label: "वर्षे", sub: "एकूण अनुभव" },
         { num: "90%+", label: "विजय दर", sub: "नोंदवलेला निकाल" },
+      ],
+    },
+    about: {
+      eyebrow: "आमच्याबद्दल",
+      titleBefore: "महाराष्ट्राच्या राजकीय क्षेत्रात ",
+      titleAccent: "रणनीतीक परिवर्तन",
+      paragraphs: [
+        "द महाराष्ट्र ॲनालिटिका ही महाराष्ट्रातील एक राजकीय सल्लागार आणि व्यवस्थापन संस्था असून ती नेते, उमेदवार, राजकीय पक्ष आणि संस्थांना सर्वसमावेशक संशोधन, डेटा-आधारित विश्लेषण आणि धोरणात्मक सल्ला प्रदान करते.",
+        "बदलते राजकीय प्रवाह, जनमत, प्रत्यक्ष मैदानी वास्तव आणि डिजिटल मीडिया गतिशीलतेचा अभ्यास करून आम्ही माहितीपूर्ण निर्णय घेण्यासाठी व प्रभावी राजकीय व्यवस्थापनासाठी तथ्यपूर्ण अंतर्दृष्टी आणि धोरणात्मक उपाय देतो.",
       ],
     },
     visionMission: {
