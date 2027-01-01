@@ -104,18 +104,8 @@ export const CONTENT = {
       bio1Org: "The Maharashtra Analytica",
       bio1After:
         ". Unifying Deep Political Expertise with Rigorous Analytical Acumen, he Guides Parties, Candidates, and Elected Leaders Toward Evidence-Based Campaign Victories and Sustainable Political Success.",
-      bio2: "Guiding the Organisation with a Clear Vision, Strategic Perspective, and a Commitment to Creating Meaningful Impact in Maharashtra’s Political Landscape.",
       expPill: "10+ Years Expertise · Electoral & Political Strategy",
-      quote: "“Research Strategy Analysis for Leadership.”",
-      quoteAuthor: "— Sandeep Tikate",
-      msgLabel: "A Message from the Founder",
-      msgTitleBefore: "Building Better Decisions Through ",
-      msgTitleAccent: "Clarity & Insight.",
-      msgParagraphs: [
-        "Political Strategy Begins with Understanding the People, Environments, and Realities that Shape Decisions. At The Maharashtra Analytica, We Believe Effective Strategy is Built on Sound Research, Thoughtful Analysis, and a Clear Understanding of the Ground.",
-        "Our Approach Combines Political Intelligence, Analytical Thinking, and Strategic Perspective to help Leaders, Organisations, and Candidates Navigate Complex Challenges and make Informed Decisions with Clarity and Confidence.",
-        "Our Purpose is Simple: to Transform Information into Insight, Insight into Strategy, and Strategy into Meaningful Action.",
-      ],
+      photoLabel: "Founder Portrait",
     },
     services: {
       eyebrow: "Our Services",
@@ -289,18 +279,8 @@ export const CONTENT = {
       bio1Org: "द महाराष्ट्र ॲनालिटिका",
       bio1After:
         "चे दूरदृष्टी असलेले संस्थापक व संचालक आहेत. सखोल राजकीय जाण आणि कठोर विश्लेषणात्मक दृष्टी यांच्या संयोगाने ते राजकीय पक्ष, उमेदवार आणि लोकप्रतिनिधींना तथ्यपूर्ण प्रचार विजय आणि शाश्वत राजकीय यशाकडे मार्गदर्शन करतात.",
-      bio2: "स्पष्ट दृष्टी, धोरणात्मक विचारसरणी आणि महाराष्ट्राच्या राजकीय क्षेत्रात अर्थपूर्ण प्रभाव निर्माण करण्याच्या वचनबद्धतेने ते संस्थेचे नेतृत्व करतात.",
       expPill: "१०+ वर्षांचा अनुभव · निवडणूक व राजकीय रणनीती",
-      quote: "“नेतृत्वासाठी संशोधन, रणनीती आणि विश्लेषण.”",
-      quoteAuthor: "— संदीप टिकटे",
-      msgLabel: "संस्थापकांचा संदेश",
-      msgTitleBefore: "स्पष्टता आणि अंतर्दृष्टीद्वारे ",
-      msgTitleAccent: "उत्तम निर्णय घडवणे.",
-      msgParagraphs: [
-        "राजकीय रणनीतीची सुरुवात लोक, परिस्थिती आणि निर्णय घडवणाऱ्या वास्तवाची समजून घेण्यातून होते. द महाराष्ट्र ॲनालिटिकामध्ये आमचा विश्वास आहे की प्रभावी रणनीती ही भक्कम संशोधन, विचारपूर्वक विश्लेषण आणि तळागाळाच्या स्पष्ट समजुतीवर आधारित असते.",
-        "आमचा दृष्टिकोन राजकीय बुद्धिमत्ता, विश्लेषणात्मक विचार आणि धोरणात्मक दृष्टी यांना एकत्रित करून नेते, संस्था आणि उमेदवारांना गुंतागुंतीच्या आव्हानांवर मात करून स्पष्टता व आत्मविश्वासाने योग्य निर्णय घेण्यास मदत करतो.",
-        "आमचा उद्देश साधा आहे: माहितीचे अंतर्दृष्टीत, अंतर्दृष्टीचे रणनीतीत आणि रणनीतीचे अर्थपूर्ण कृतीत रूपांतर करणे.",
-      ],
+      photoLabel: "संस्थापकांचे छायाचित्र",
     },
     services: {
       eyebrow: "आमच्या सेवा",
