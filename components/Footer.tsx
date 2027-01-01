@@ -14,8 +14,8 @@ export default function Footer() {
           © {year} {t.footer.rights}
         </p>
         <div className="flex flex-wrap gap-5">
-          <a href="#about" className="transition hover:text-yellow-600">
-            {t.nav.about}
+          <a href="#vision-mission" className="transition hover:text-yellow-600">
+            {t.nav.vision}
           </a>
           <a href="#leadership" className="transition hover:text-yellow-600">
             {t.nav.leadership}

@@ -45,7 +45,7 @@ export const PROJECT_IMAGES = [
 export const CONTENT = {
   en: {
     nav: {
-      about: "About",
+      vision: "Vision & Mission",
       leadership: "Leadership",
       services: "Services",
       projects: "Projects",
@@ -73,23 +73,22 @@ export const CONTENT = {
         { num: "90%+", label: "Win Rate", sub: "Recorded Outcome" },
       ],
     },
-    about: {
-      eyebrow: "About Us · Who We Are",
-      titleBefore: "Driving Strategic Transformation in ",
-      titleAccent: "Maharashtra’s Political Landscape",
-      paragraphs: [
-        "The Maharashtra Analytica is a Political Consulting and Management Organisation in Maharashtra, Providing Leaders, Candidates, Political Parties, and Institutions with Comprehensive Research, Data-Driven Analysis, and Strategic Advisory.",
-        "By Examining Evolving Political Trends, Public Sentiment, Ground Realities, and Digital Media Dynamics, we Deliver Evidence-Based Insights and Strategic Solutions that Support Informed Decision-Making and Effective Political Management.",
-      ],
-      principles: [
-        "Long-Term Stability",
-        "Credibility & Trust",
-        "Public Engagement",
-        "Evidence-Based Methodology",
-        "Transparency & Accountability",
-        "Continuous Improvement",
-      ],
-      principlesCaption: "Principles That Guide Lasting Progress",
+    visionMission: {
+      eyebrow: "Vision & Mission",
+      titleBefore: "Purpose That Drives ",
+      titleAccent: "Every Strategy & Decision",
+      vision: {
+        label: "Our Vision",
+        title: "Shaping Research-Led Political Leadership",
+        text: "To foster a modern, transparent, and data-driven political ecosystem across Maharashtra and India—where verified ground intelligence, public trust, and forward-looking technology empower informed leadership and lasting societal progress.",
+        points: ["Informed Leadership", "Transparent Governance", "Long-Term Public Trust"],
+      },
+      mission: {
+        label: "Our Mission",
+        title: "Turning Ground Reality Into Decisive Action",
+        text: "To replace guesswork with clear, actionable direction by uniting scientific surveys, ground intelligence, campaign management, media strategy, policy advisory, and performance evaluation—enabling leaders, parties, and institutions to deliver measurable impact.",
+        points: ["Research & Surveys", "Campaign & Outreach", "Policy & Evaluation"],
+      },
     },
     founder: {
       eyebrow: "Founder & Leadership",
@@ -199,7 +198,7 @@ export const CONTENT = {
       ],
     },
     contact: {
-      eyebrow: "Contact · Social · Website",
+      eyebrow: "Contact",
       title: "Connect With The Maharashtra Analytica",
       desc: "Reach our Pune headquarters directly for political consulting, constituency surveys, strategic briefings, or media enquiries.",
       siteBtn: "maharashtraanalytica.com ↗",
@@ -220,7 +219,7 @@ export const CONTENT = {
   },
   mr: {
     nav: {
-      about: "आमच्याबद्दल",
+      vision: "ध्येय व उद्दिष्ट",
       leadership: "नेतृत्व",
       services: "सेवा",
       projects: "प्रकल्प",
@@ -248,23 +247,22 @@ export const CONTENT = {
         { num: "90%+", label: "विजय दर", sub: "नोंदवलेला निकाल" },
       ],
     },
-    about: {
-      eyebrow: "आमच्याबद्दल · आम्ही कोण आहोत",
-      titleBefore: "महाराष्ट्राच्या राजकीय क्षेत्रात ",
-      titleAccent: "रणनीतीक परिवर्तन",
-      paragraphs: [
-        "द महाराष्ट्र ॲनालिटिका ही महाराष्ट्रातील एक राजकीय सल्लागार आणि व्यवस्थापन संस्था असून ती नेते, उमेदवार, राजकीय पक्ष आणि संस्थांना सर्वसमावेशक संशोधन, डेटा-आधारित विश्लेषण आणि धोरणात्मक सल्ला प्रदान करते.",
-        "बदलते राजकीय प्रवाह, जनमत, प्रत्यक्ष मैदानी वास्तव आणि डिजिटल मीडिया गतिशीलतेचा अभ्यास करून आम्ही माहितीपूर्ण निर्णय घेण्यासाठी व प्रभावी राजकीय व्यवस्थापनासाठी तथ्यपूर्ण अंतर्दृष्टी आणि धोरणात्मक उपाय देतो.",
-      ],
-      principles: [
-        "दीर्घकालीन स्थैर्य",
-        "विश्वासार्हता व विश्वास",
-        "लोकसहभाग",
-        "तथ्यपूर्ण कार्यपद्धती",
-        "पारदर्शकता व जबाबदारी",
-        "सातत्यपूर्ण सुधारणा",
-      ],
-      principlesCaption: "शाश्वत प्रगतीला दिशा देणारी तत्त्वे",
+    visionMission: {
+      eyebrow: "ध्येय व उद्दिष्ट",
+      titleBefore: "प्रत्येक रणनीती व निर्णयामागील ",
+      titleAccent: "आमची दिशा आणि भूमिका",
+      vision: {
+        label: "आमचे ध्येय (Vision)",
+        title: "संशोधनाधारित राजकीय नेतृत्वाची उभारणी",
+        text: "महाराष्ट्र आणि भारतात आधुनिक, पारदर्शक व डेटा-आधारित राजकीय परिसंस्था घडवणे—जिथे प्रत्यक्ष मैदानी माहिती, जनतेचा विश्वास आणि आधुनिक तंत्रज्ञानाच्या जोरावर सक्षम नेतृत्व आणि शाश्वत सामाजिक प्रगती साध्य होईल.",
+        points: ["सक्षम नेतृत्व", "पारदर्शक प्रशासन", "दीर्घकालीन जनविश्वास"],
+      },
+      mission: {
+        label: "आमचे उद्दिष्ट (Mission)",
+        title: "मैदानी वास्तवाचे निर्णायक कृतीत रूपांतर",
+        text: "शास्त्रशुद्ध सर्वेक्षणे, ग्राउंड इंटेलिजन्स, प्रचार व्यवस्थापन, मीडिया रणनीती, धोरणात्मक सल्ला आणि कामगिरी मूल्यमापन यांची सांगड घालून अंदाजाऐवजी स्पष्ट, कृतीशील दिशा देणे—जेणेकरून नेते, पक्ष व संस्था प्रभावी परिणाम साधू शकतील.",
+        points: ["संशोधन व सर्वेक्षणे", "प्रचार व जनसंपर्क", "धोरण व मूल्यमापन"],
+      },
     },
     founder: {
       eyebrow: "संस्थापक आणि नेतृत्व",
@@ -374,7 +372,7 @@ export const CONTENT = {
       ],
     },
     contact: {
-      eyebrow: "संपर्क · सोशल मीडिया · वेबसाइट",
+      eyebrow: "संपर्क",
       title: "द महाराष्ट्र ॲनालिटिकाशी संपर्क साधा",
       desc: "राजकीय सल्ला, मतदारसंघ सर्वेक्षण किंवा धोरणात्मक चर्चेसाठी आमच्या पुणे कार्यालयाशी थेट संपर्क साधा.",
       siteBtn: "maharashtraanalytica.com ↗",

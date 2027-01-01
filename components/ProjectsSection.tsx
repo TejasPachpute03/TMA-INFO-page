@@ -62,31 +62,23 @@ export default function ProjectsSection() {
           ))}
         </div>
 
-        {/* Clients & Political Engagements Panel */}
-        <div
-          id="clients"
-          className="print-preserve mt-5 rounded-[24px] border border-[#f5c800]/28 bg-[#171715] p-5 text-white shadow-[0_24px_65px_rgba(24,20,13,0.14)] md:p-6"
-        >
-          <div className="mb-4 flex flex-wrap items-end justify-between gap-x-8 gap-y-2.5">
+        {/* Clients & Political Engagements Panel (equal padding on all 4 sides) */}
+        <div id="clients" className="print-preserve clients-panel-box">
+          <div className="clients-panel-head">
             <div>
               <span className="eyebrow eyebrow-dark">{t.projects.clientsEyebrow}</span>
-              <h3 className="font-tma-serif mt-1.5 text-[24px] font-semibold text-white">
+              <h3 className="font-tma-serif mt-1.5 text-[24px] font-semibold leading-tight text-white">
                 {t.projects.clientsTitle}
               </h3>
             </div>
-            <p className="max-w-[400px] text-[12.8px] leading-[1.5] text-white/65">
+            <p className="max-w-[400px] text-left text-[12.8px] leading-[1.5] text-white/65 lg:text-right">
               {t.projects.clientsNote}
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-3.5 md:grid-cols-3 lg:grid-cols-5">
-            {t.projects.clients.map((client, idx) => (
-              <div
-                key={client.label}
-                className={`rounded-2xl border border-white/10 bg-white/5 px-3.5 py-4 text-center transition hover:border-[#f5c800] ${
-                  idx === t.projects.clients.length - 1 ? "col-span-2 md:col-span-1" : ""
-                }`}
-              >
+          <div className="clients-panel-grid">
+            {t.projects.clients.map((client) => (
+              <div key={client.label} className="clients-panel-tile">
                 <strong className="font-tma-sans block text-[30px] font-semibold leading-none tracking-[-0.04em] tabular-nums text-[#f5c800]">
                   {client.num}
                 </strong>
