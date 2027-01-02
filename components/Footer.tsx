@@ -17,9 +17,6 @@ export default function Footer() {
           <a href="#about" className="transition hover:text-yellow-600">
             {t.nav.about}
           </a>
-          <a href="#vision-mission" className="transition hover:text-yellow-600">
-            {t.nav.vision}
-          </a>
           <a href="#leadership" className="transition hover:text-yellow-600">
             {t.nav.leadership}
           </a>

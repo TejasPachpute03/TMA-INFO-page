@@ -24,7 +24,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={devanagari.variable}>
+    <html lang="mr" className={devanagari.variable}>
       <body>{children}</body>
     </html>
   );

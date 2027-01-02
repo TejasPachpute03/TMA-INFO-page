@@ -37,7 +37,6 @@ export const CONTENT = {
   en: {
     nav: {
       about: "About",
-      vision: "Vision & Mission",
       leadership: "Leadership",
       services: "Services",
       projects: "Projects",
@@ -81,14 +80,12 @@ export const CONTENT = {
       vision: {
         label: "Our Vision",
         title: "Shaping Research-Led Political Leadership",
-        text: "To foster a modern, transparent, and data-driven political ecosystem across Maharashtra and India—where verified ground intelligence, public trust, and forward-looking technology empower informed leadership and lasting societal progress.",
-        points: ["Informed Leadership", "Transparent Governance", "Long-Term Public Trust"],
+        text: "To build a transparent, data-driven political ecosystem across Maharashtra and India where verified ground intelligence and technology empower lasting progress.",
       },
       mission: {
         label: "Our Mission",
         title: "Turning Ground Reality Into Decisive Action",
-        text: "To replace guesswork with clear, actionable direction by uniting scientific surveys, ground intelligence, campaign management, media strategy, policy advisory, and performance evaluation—enabling leaders, parties, and institutions to deliver measurable impact.",
-        points: ["Research & Surveys", "Campaign & Outreach", "Policy & Evaluation"],
+        text: "To combine scientific surveys, ground intelligence, campaigns, media strategy, policy advisory, and evaluation for confident, measurable leadership decisions.",
       },
     },
     founder: {
@@ -200,8 +197,12 @@ export const CONTENT = {
     },
     contact: {
       eyebrow: "Contact",
-      title: "Connect With The Maharashtra Analytica",
-      desc: "Reach our Pune headquarters directly for political consulting, constituency surveys, strategic briefings, or media enquiries.",
+      brandTagline: [
+        "Empowering Leaders",
+        "Strengthening Politics",
+        "Creating the Future",
+      ],
+      desc: "Delivering Research-Driven Political Consulting, Strategic Analysis, and Data-Informed Campaign Management Across Maharashtra.",
       siteBtn: "maharashtraanalytica.com ↗",
       waBtn: "WhatsApp Us",
       socialTitle: "Official Social Media Handles",
@@ -221,7 +222,6 @@ export const CONTENT = {
   mr: {
     nav: {
       about: "आमच्याबद्दल",
-      vision: "ध्येय व उद्दिष्ट",
       leadership: "नेतृत्व",
       services: "सेवा",
       projects: "प्रकल्प",
@@ -265,14 +265,12 @@ export const CONTENT = {
       vision: {
         label: "आमचे ध्येय (Vision)",
         title: "संशोधनाधारित राजकीय नेतृत्वाची उभारणी",
-        text: "महाराष्ट्र आणि भारतात आधुनिक, पारदर्शक व डेटा-आधारित राजकीय परिसंस्था घडवणे—जिथे प्रत्यक्ष मैदानी माहिती, जनतेचा विश्वास आणि आधुनिक तंत्रज्ञानाच्या जोरावर सक्षम नेतृत्व आणि शाश्वत सामाजिक प्रगती साध्य होईल.",
-        points: ["सक्षम नेतृत्व", "पारदर्शक प्रशासन", "दीर्घकालीन जनविश्वास"],
+        text: "महाराष्ट्र व भारतात पारदर्शक आणि डेटा-आधारित राजकीय परिसंस्था घडवणे—जिथे मैदानी माहिती व तंत्रज्ञानातून शाश्वत प्रगती साध्य होईल.",
       },
       mission: {
         label: "आमचे उद्दिष्ट (Mission)",
         title: "मैदानी वास्तवाचे निर्णायक कृतीत रूपांतर",
-        text: "शास्त्रशुद्ध सर्वेक्षणे, ग्राउंड इंटेलिजन्स, प्रचार व्यवस्थापन, मीडिया रणनीती, धोरणात्मक सल्ला आणि कामगिरी मूल्यमापन यांची सांगड घालून अंदाजाऐवजी स्पष्ट, कृतीशील दिशा देणे—जेणेकरून नेते, पक्ष व संस्था प्रभावी परिणाम साधू शकतील.",
-        points: ["संशोधन व सर्वेक्षणे", "प्रचार व जनसंपर्क", "धोरण व मूल्यमापन"],
+        text: "सर्वेक्षणे, ग्राउंड इंटेलिजन्स, प्रचार व्यवस्थापन, मीडिया रणनीती, धोरण सल्ला व मूल्यमापनाद्वारे अचूक आणि परिणामकारक निर्णयक्षमता देणे.",
       },
     },
     founder: {
@@ -282,7 +280,7 @@ export const CONTENT = {
       subtitle:
         "विचारपूर्वक दृष्टिकोन, धोरणात्मक स्पष्टता आणि महाराष्ट्राच्या राजकीय क्षेत्रात अर्थपूर्ण प्रगती करण्याच्या वचनबद्धतेतून घडलेली दृष्टी.",
       role: "संस्थापक आणि संचालक",
-      name: "Sandeep Tikate",
+      name: "संदीप टिकटे",
       bio1Before: "संदीप टिकटे",
       bio1Mid: " हे ",
       bio1Org: "द महाराष्ट्र ॲनालिटिका",
@@ -384,8 +382,12 @@ export const CONTENT = {
     },
     contact: {
       eyebrow: "संपर्क",
-      title: "द महाराष्ट्र ॲनालिटिकाशी संपर्क साधा",
-      desc: "राजकीय सल्ला, मतदारसंघ सर्वेक्षण किंवा धोरणात्मक चर्चेसाठी आमच्या पुणे कार्यालयाशी थेट संपर्क साधा.",
+      brandTagline: [
+        "नेत्यांचे सक्षमीकरण",
+        "राजकारणाची मजबुती",
+        "भविष्याची निर्मिती",
+      ],
+      desc: "संपूर्ण महाराष्ट्रात संशोधन-आधारित राजकीय सल्लागार, धोरणात्मक विश्लेषण आणि डेटा-आधारित प्रचार व्यवस्थापन.",
       siteBtn: "maharashtraanalytica.com ↗",
       waBtn: "WhatsApp वर संपर्क",
       socialTitle: "अधिकृत सोशल मीडिया लिंक्स",

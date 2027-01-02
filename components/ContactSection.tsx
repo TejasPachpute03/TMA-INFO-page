@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState } from "react";
 import { Globe, Mail, MapPin, Phone } from "lucide-react";
 import {
@@ -73,13 +74,32 @@ export default function ContactSection() {
     <section id="contact" className="border-y border-black/10 bg-white py-8 md:py-10">
       <div className="tma-container">
         <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:gap-11">
-          {/* Left: Official Website, WhatsApp, Icon-Only Socials */}
+          {/* Left: Brand Logo Lockup, Description, CTAs & Icon-Only Socials */}
           <div>
             <span className="eyebrow">{t.contact.eyebrow}</span>
-            <h2 className="font-tma-serif mt-2 text-[clamp(1.8rem,2.8vw,2.3rem)] font-semibold leading-[1.15] text-[#111111]">
-              {t.contact.title}
-            </h2>
-            <p className="mt-3 mb-5 text-[15px] text-[#526078]">{t.contact.desc}</p>
+
+            {/* Logo + 3-line Tagline (exact match to main site ContactFooter.tsx) */}
+            <div className="mt-4 flex items-center gap-4 sm:gap-5">
+              <Image
+                src="/images/tma-logo.png"
+                alt="The Maharashtra Analytica Logo"
+                width={96}
+                height={96}
+                className="h-[82px] w-[82px] shrink-0 object-contain sm:h-[92px] sm:w-[92px]"
+              />
+              <p className="text-[11px] font-bold uppercase leading-[1.55] tracking-[0.15em] text-[#111111] sm:text-[12px]">
+                {t.contact.brandTagline.map((line, i) => (
+                  <span key={line}>
+                    {line}
+                    {i < t.contact.brandTagline.length - 1 && <br />}
+                  </span>
+                ))}
+              </p>
+            </div>
+
+            <p className="mt-4 mb-5 max-w-[46ch] text-[14.5px] leading-[1.68] text-[#333333]">
+              {t.contact.desc}
+            </p>
 
             <div className="flex flex-wrap gap-2.5">
               <a

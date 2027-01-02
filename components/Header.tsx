@@ -6,7 +6,7 @@ import { Menu, X } from "lucide-react";
 import { SITE_URL } from "@/data/content";
 import { useLanguage } from "./LanguageContext";
 
-const NAV_IDS = ["about", "vision-mission", "leadership", "services", "projects", "contact"] as const;
+const NAV_IDS = ["about", "leadership", "services", "projects", "contact"] as const;
 
 export default function Header() {
   const { lang, setLang, t } = useLanguage();
@@ -39,7 +39,6 @@ export default function Header() {
 
   const navItems = [
     { id: "about", label: t.nav.about },
-    { id: "vision-mission", label: t.nav.vision },
     { id: "leadership", label: t.nav.leadership },
     { id: "services", label: t.nav.services },
     { id: "projects", label: t.nav.projects },
@@ -101,21 +100,21 @@ export default function Header() {
           >
             <button
               type="button"
-              onClick={() => setLang("en")}
-              className={`cursor-pointer rounded-full px-2.5 py-1 text-[11.5px] font-bold transition ${
-                lang === "en" ? "bg-[#111111] text-[#f5c800]" : "text-[#526078]"
-              }`}
-            >
-              EN
-            </button>
-            <button
-              type="button"
               onClick={() => setLang("mr")}
               className={`cursor-pointer rounded-full px-2.5 py-1 text-[11.5px] font-bold transition ${
                 lang === "mr" ? "bg-[#111111] text-[#f5c800]" : "text-[#526078]"
               }`}
             >
               मराठी
+            </button>
+            <button
+              type="button"
+              onClick={() => setLang("en")}
+              className={`cursor-pointer rounded-full px-2.5 py-1 text-[11.5px] font-bold transition ${
+                lang === "en" ? "bg-[#111111] text-[#f5c800]" : "text-[#526078]"
+              }`}
+            >
+              EN
             </button>
           </div>
 
